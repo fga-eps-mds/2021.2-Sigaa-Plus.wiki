@@ -130,7 +130,9 @@ Para fazer o download da imagem para o seu computador, use o nome da imagem junt
 Depois disso, você pode executar a imagem usando o comando pull e a ID da imagem: `sudo docker run -i -t [image]`
 
 
-
+## Referências
+* [Git](https://git-scm.com/about) 
+* [Docker](https://www.hostinger.com.br/tutoriais/install-docker-ubuntu)
 
 
 
