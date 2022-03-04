@@ -2,7 +2,7 @@
 ## :twisted_rightwards_arrows: Git 
 
 ### :heavy_check_mark:  Instalando e configurando o Git
-Objetivando-se proporcionar estabilidade às versões anteriores, facilitar o trabalho em equipe e ramificar o projeto, utilizamos o **Git**, sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.
+Com o objetivo de proporcionar estabilidade às versões anteriores, facilitar o trabalho em equipe e ramificar o projeto, utilizamos o **Git**, sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.
 Abaixo segue tópicos relacionados à instalação em diferentes sistemas operacionais e um pequeno tutorial de como utilizá-lo.
 
 ### :large_orange_diamond: Linux
@@ -17,14 +17,14 @@ No Fedora, execulte:
 Para as demais distribuições do Linux, veja o comando em : <br> http://git-scm.com/download/linux
 
 ### :large_orange_diamond: Windows
-Primeiro acesse o [site oficial]() para baixar o instalador do git. Escolha o sistema operacional que você pretende instalar (no caso o Windows) e baixe o instalador apropriado, de preferência sua última versão.
 
+Primeiro acesse o [site oficial]() para baixar o instalador do git. 
+
+Escolha o sistema operacional que você pretende instalar (no caso o Windows) e baixe o instalador apropriado, de preferência sua última versão.
 
 Após o instalador se baixado, execute-o.
 
-
 A primeira tela do instalador do GIT apresenta os termos da licença de utilização do GIT. Basta clicar em Next.
-
 
 A segunda tela é para a seleção do local da instalação, eu mantenho o padrão C:\Program Files\Git, mas sinta-se livre para alterar. Após definir o local da instalação do GIT, clique em Next.
 
@@ -118,7 +118,17 @@ Se você estiver utilizando MacOS, certifique-se de estar utilizando MAC OS X Si
 * Acesse os [site oficial](https://docs.docker.com/desktop/windows/install/) para a instalação do Docker Desktop;
 
 
-##  Utilitário de linha de comando
+## :heavy_check_mark: Como começar a usar o Docker
+*Obs:* Essa parte do tutorial  será baseada em um sistema Ubuntu 18.04.
+
+Como o Docker já foi instalado, tudo o que você precisa agora é usar a imagem de teste para verificar se tudo está funcionando como deveria. Faça isso usando o comando: `sudo docker run hello-world`
+
+Se você quiser procurar por imagens disponíveis, você só precisa usar o seguinte comando: `sudo docker search [search_query]`
+
+Para fazer o download da imagem para o seu computador, use o nome da imagem junto com o comando a seguir: `sudo docker pull [image_name]`
+
+Depois disso, você pode executar a imagem usando o comando pull e a ID da imagem: `sudo docker run -i -t [image]`
+
 
 
 
