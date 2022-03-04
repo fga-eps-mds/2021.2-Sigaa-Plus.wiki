@@ -1,5 +1,5 @@
 # Tutoriais
-## Git
+## :twisted_rightwards_arrows: Git 
 
 ### Instalando e configurando o Git
 Objetivando-se proporcionar estabilidade às versões anteriores, facilitar o trabalho em equipe e ramificar o projeto, utilizamos o **Git**, sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.
