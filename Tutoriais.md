@@ -1,11 +1,11 @@
-# Tutoriais
+
 ## :twisted_rightwards_arrows: Git 
 
-### Instalando e configurando o Git
+### :heavy_check_mark:  Instalando e configurando o Git
 Objetivando-se proporcionar estabilidade às versões anteriores, facilitar o trabalho em equipe e ramificar o projeto, utilizamos o **Git**, sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.
 Abaixo segue tópicos relacionados à instalação em diferentes sistemas operacionais e um pequeno tutorial de como utilizá-lo.
 
-### Linux
+### :large_orange_diamond: Linux
 Para instalar o Git no Ubunto, ou em outra distribuição baseada em Debian, execute no terminal da sua máquina: <br>
 
 ` $ sudo apt-get install git ` <br>
@@ -16,7 +16,7 @@ No Fedora, execulte:
 
 Para as demais distribuições do Linux, veja o comando em : <br> http://git-scm.com/download/linux
 
-### Windows
+### :large_orange_diamond: Windows
 Primeiro acesse o [site oficial]() para baixar o instalador do git. Escolha o sistema operacional que você pretende instalar (no caso o Windows) e baixe o instalador apropriado, de preferência sua última versão.
 
 
@@ -36,19 +36,23 @@ Feito isso, dê duplo clique no ícone do Git Bash e será aberto um terminal, c
 
 Esse prompt será o seu terminal! Sempre que falarmos de terminal, estamos falando do Git Bash.
 
-### Mac
+### :large_orange_diamond: Mac
 
 Baixe a [última versão](https://code.google.com/p/git-osx-installer/downloads) do instalador gráfico do Git para Mac OS X .
 
 Agora é só abrir o terminal e se prepara para utilizar o Git!
 
-### Configurações básicas
+
+### :heavy_check_mark: Configurações básicas
+
+
 * Setar o usuário: `git config –global user.name “seuUserName”`
 * Setar o seu email: `git config –global user.email meuemail@gmail.com.br`
 * Setar o editor: `git config --global core.editor vim`
 * Criar um repositório: `git init`
 
-### Principais comandos
+ 
+### :heavy_check_mark: Principais comandos
 * Verificar status dos arquivos/diretórios: `git status`
 
 
@@ -78,6 +82,44 @@ Agora é só abrir o terminal e se prepara para utilizar o Git!
    * Para realizar merge, é necessário estar no branch que receberá todas as alterações <br>
    * Listar branches: `git branch` <br>
    * Atualizar as branch do repositório local ,baixar as referências (refs) com nomes ou tags de um ou mais repositórios (caso você tenha outro remote além do origin configurado), junto com os objetos necessários para completá-los. Basicamente ele atualiza as referências locais com relações às remotas, mas não faz o merge com o branch local:  `git fetch`
+
+
+# :whale: Docker
+O projeto utilizou o Docker como ambiente de desenvolvimento do plugin. O Docker é  uma plataforma de software que siimplifica o processo de **construção, execução, execução, gerenciamento e distribuição** de aplicativos.
+Ele faz isso **virtualizando o sistema operacional do computador no qual está instalado e sendo executado**
+
+## :heavy_check_mark: Instalando e configurando o Docker
+
+### :large_blue_diamond: Linux 
+
+* Abra o terminal com o atalho Ctrl + Alt + T.
+* Baixe as últimas atualizações do sistema: `$ sudo apt update && sudo apt upgrade` 
+*  Instale utilizando o repositório do Ubuntu 20.04 : `$ sudo apt install docker.io`
+* Inicie o Docker : `$ sudo systemctl start docker `
+* Entretanto, garanta que ele seja iniciado após a reinicialização: `$ sudo systemctl enable docker `
+* Verifique a versão instalada: `$ docker -v`
+
+### :large_blue_diamond: MacOS
+
+Se você estiver utilizando MacOS, certifique-se de estar utilizando MAC OS X Sierra 10.12 ou superior.
+
+* Baixe o Docker para Mac;
+* Dê duplo clique no arquivo DMG, autorize a instalação e informe sua senha de administrador, depois dê um duplo clique em Docker.app para iniciar.
+* Execute os seguintes comandos no terminal para verificar se está tudo ok:
+`$ docker --version`<br>
+`$ docker-compose --version`<br>
+`$ docker-machine --version`<br>
+
+### :large_blue_diamond: Windows 
+
+* Verifique se o suporte a virtualização está habilitado em seu computador;
+* Seu Windows deve ser 64bits versão 1607 e build: 14393.0;
+* Você deve habilitar o recurso do hyper-v;
+* Acesse os [site oficial](https://docs.docker.com/desktop/windows/install/) para a instalação do Docker Desktop;
+
+
+##  Utilitário de linha de comando
+
 
 
 
