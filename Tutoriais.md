@@ -129,10 +129,30 @@ Para fazer o download da imagem para o seu computador, use o nome da imagem junt
 
 Depois disso, você pode executar a imagem usando o comando pull e a ID da imagem: `sudo docker run -i -t [image]`
 
+# Node.js
+Para o desenvolvimento do plugin, o projeto utilizou a tecnologia Node.js. O tutorial a seguir tem como referência o sistema operacional Ubunto 18.04.<br>
+A maneira mais rápida e fácil de instalar o Node.js em um servidor Ubuntu 18.04 é atrvés do repositório oficial.
+1. Primeiramente, acesse seu servidor via SSH: `$ ssh usuario@endereço_ip_servidor`
+2. Se você está operando de um sistema com Ubuntu, basta abrir um terminal através do atalho ctrl+t, e atualizar o seu sistema com o comando: `sudo apt update`
+3. Feito isso, instale o Node.js com o seguinte comando: `$ sudo apt install nodejs`
+4. Você também pode instalar o NPM, que é um pacote gerenciador do Node.js: `sudo apt install npm`
+5. Finalmente, verifique a versão instalada: `$ nodejs -v`
+
+# Pupperteer
+Para fazer o Scraping, utilizou-se o Pupperteer, que pode ser um control programático remoto para obter o Content Scraping. Para instalá-lo é simples, entretanto é necessário ter o Node.js já instalado na sua máquina. Primeiramente: <br>
+1. Abra o repositório local do projeto
+2. Dê o seguinte comando: `$ npm install puppeteer`
+
+# Vue.js
+Como framework front-end foi utilizado o framework Vue.js. Para instalá-lo, basta fazer: `$ npm install vue`
+
 
 ## Referências
 * [Git](https://git-scm.com/about) 
 * [Docker](https://www.hostinger.com.br/tutoriais/install-docker-ubuntu)
-
+* [Node.js](https://www.hostinger.com.br/tutoriais/instalar-node-js-ubuntu)
+* [Puppertteer](https://dotlayer.com/how-to-install-and-configure-puppeteer-on-ubuntu-18-04-lts/)
+* [Vue.js](https://br.vuejs.org/v2/guide/installation.html)
+ 
 
 
