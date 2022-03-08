@@ -6,10 +6,15 @@ Para clonar o repositório basta fazer : <br>
 
 Feito isso e já  baixado todas as tecnologias listadas na página de tutoriais, basta dar os seguintes comandos: <br>
 1. `$ npm run serve`
-2. `$ npm run dev`
- 
+2. `$ npm i` 
+3. `$ npm run api`
 
-O nosso projeto estará na porta 8080. 
+E em outro terminal:
+
+4.  `$ npm run dev `
+
+O nosso projeto estará na porta 8080.
+E os Dados da api na porta 3000/equivalencias. 
 
 
-Depois basta dar o comando : `$ npm run dev`;
+Com isso a aplicação já estará rodando.
