@@ -4,7 +4,7 @@ Para clonar o repositório basta fazer : <br>
 `$ git clone https://github.com/fga-eps-mds/2021.2-Sigaa-Plus.git`
 
 
-Feito isso e já  baixado todas as tecnologias listadas na página de tutoriais, basta dar os seguintes comandos: <br>
+Feito isso e já  baixado todas as tecnologias listadas na página de [tutoriais](https://github.com/fga-eps-mds/2021.2-Sigaa-Plus/wiki/Tutoriais), basta dar os seguintes comandos: <br>
 1. `$ npm run serve`
 2. `$ npm i` 
 3. `$ npm run api`
