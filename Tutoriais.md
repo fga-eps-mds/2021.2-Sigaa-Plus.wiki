@@ -138,21 +138,13 @@ A maneira mais rápida e fácil de instalar o Node.js em um servidor Ubuntu 18.0
 4. Você também pode instalar o NPM, que é um pacote gerenciador do Node.js: `sudo apt install npm`
 5. Finalmente, verifique a versão instalada: `$ nodejs -v`
 
-# :computer: Pupperteer
-Para fazer o Scraping, utilizou-se o Pupperteer, que pode ser um control programático remoto para obter o Content Scraping. Para instalá-lo é simples, entretanto é necessário ter o Node.js já instalado na sua máquina. Primeiramente: <br>
-1. Abra o repositório local do projeto
-2. Dê o seguinte comando: `$ npm install puppeteer`
-
-# :computer: Vue.js
-Como framework front-end foi utilizado o framework Vue.js. Para instalá-lo, basta fazer: `$ npm install vue`
 
 
 ## Referências
 * [Git](https://git-scm.com/about) 
 * [Docker](https://www.hostinger.com.br/tutoriais/install-docker-ubuntu)
 * [Node.js](https://www.hostinger.com.br/tutoriais/instalar-node-js-ubuntu)
-* [Puppertteer](https://dotlayer.com/how-to-install-and-configure-puppeteer-on-ubuntu-18-04-lts/)
-* [Vue.js](https://br.vuejs.org/v2/guide/installation.html)
+
  
 
 
